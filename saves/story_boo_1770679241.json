@@ -1,0 +1,45 @@
+{
+  "protagonist": {
+    "name": "boo",
+    "traits": [],
+    "inventory": [],
+    "relationships": {},
+    "stats": {}
+  },
+  "story_facts": [],
+  "choice_history": [
+    {
+      "chapter": 1,
+      "choice_text": "Join the first group of pirates heading into the jungle, hoping to find the treasure.",
+      "outcome": "continues",
+      "timestamp": "2026-02-09T18:20:04.544731",
+      "consequences": []
+    },
+    {
+      "chapter": 2,
+      "choice_text": "Fight the panther alongside the pirates.",
+      "outcome": "continues",
+      "timestamp": "2026-02-09T18:20:24.726794",
+      "consequences": []
+    },
+    {
+      "chapter": 3,
+      "choice_text": "Search the fallen pirates for any supplies or valuables.",
+      "outcome": "continues",
+      "timestamp": "2026-02-09T18:20:36.802462",
+      "consequences": []
+    }
+  ],
+  "current_chapter": 4,
+  "genre": "adventure",
+  "tone": "",
+  "story_title": "boo's Adventure Adventure",
+  "created_at": "2026-02-09T18:18:16.379332",
+  "last_saved": "2026-02-09T18:20:41.217121",
+  "total_playtime_seconds": 144,
+  "metadata": {
+    "version": "1.0",
+    "choices_made": 3,
+    "endings_reached": 0
+  }
+}
